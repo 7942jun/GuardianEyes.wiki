@@ -2,3 +2,6 @@
 
 1. Project Plan. 
 [Here](https://docs.google.com/spreadsheets/d/1kd3OgHECT51I2YHs9dhAodDRSVmyEXLXXxUtqVJo-Zc/edit#gid=0)
+
+2. Weekly meeting slides & Action items.
+[Here](https://docs.google.com/presentation/d/1Kr3ZD36jfume1t25iB4zM6RNJGzkNh-z4VkTPQrJ0Ug/edit?usp=sharing)
